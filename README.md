@@ -1,24 +1,25 @@
 # Ahmed Oumessaoud
 
-**Full-stack developer · Rabat, Morocco**  
-[Digital Proweb Studio](https://www.digitproweb.com/) · [LinkedIn](https://www.linkedin.com/in/ahmed-oumessaoud) · [Email](mailto:midoeo0099@gmail.com)
+**Full-Stack & SaaS Developer** · Rabat, Morocco
 
-I build web applications and multilingual websites for businesses in Morocco. At Digital Proweb Studio, I work on everything from MySQL database design to the screens people use to manage stock, place orders or request a service.
+[www.digitproweb.com](https://www.digitproweb.com/) · [LinkedIn](https://www.linkedin.com/in/ahmed-oumessaoud)
 
-## Selected work
+At **Digital Proweb Studio**, I build custom web apps, SaaS products and admin dashboards. I work on both sides of a product, from the pages customers use to book a service to the tools teams use to manage it.
+
+## Selected projects
 
 | Project | What I built |
 | --- | --- |
-| **Hanout Stock** | A shop management app with an Arabic interface for tracking inventory. |
-| **[Najd Assistance](https://www.najdassistance.com/)** | A French and Arabic service website with right-to-left layouts and WhatsApp booking links. |
-| **E-commerce app** | An online store built with Laravel and MySQL, with Stripe for payments. |
-| **Portfolio** | A responsive site built with React and Tailwind CSS. |
-| **WordPress theme** | A custom theme for publishing and updating website content. |
+| **Optinova** | A platform for business formation and management services, with a dashboard for updating service pages. |
+| **Bahyawi Voyages** | A travel agency website where staff can update the information visitors use to plan a trip. |
+| **Tripavel** | A VIP transport and excursions website with booking enquiries and an admin dashboard. |
+| **Hanout Stock** | An inventory app with an Arabic interface for shop owners. |
+| **[Najd Assistance](https://www.najdassistance.com/)** | A bilingual service website with right-to-left Arabic layouts and WhatsApp booking links. |
 
-## Tools I use
+## Tech stack
 
-- **Backend and data** · PHP, Laravel, MySQL
-- **Frontend** · JavaScript, React, HTML, CSS, Tailwind CSS, Bootstrap
-- **Content and design** · WordPress, Canva
+- **Frontend** · React, Next.js, JavaScript, Tailwind CSS, HTML5, CSS3
+- **Backend & data** · PHP, Laravel, MySQL
+- **Delivery** · Git, responsive design, performance optimization and technical SEO
 
-Have a project in mind? [Tell me what you want to build](https://www.linkedin.com/in/ahmed-oumessaoud) in English, French or Arabic.
+[Explore my portfolio and start a project →](https://www.digitproweb.com/)
